@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /explorar
+Disallow: /publicar
+Disallow: /chat
+Disallow: /perfil
+Disallow: /verificar-email
+
+Sitemap: https://bicano.com.br/sitemap.xml

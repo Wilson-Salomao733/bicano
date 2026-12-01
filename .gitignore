@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+
+# Python cache (if any scripts are added)
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local runtime artifacts
+*.log
+
+# Monorepo build/dependency dirs (also covered by subproject .gitignore)
+backend/_build/
+backend/deps/
+bico-near-me/node_modules/
+bico-near-me/dist/
